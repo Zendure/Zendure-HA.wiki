@@ -1,3 +1,5 @@
+# This wiki is for version 1.0.42 onwards
+
 # Configuration Local MQTT
 The configuration of local MQTT requires multiple steps which makes it difficult to install
 
