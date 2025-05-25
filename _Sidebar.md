@@ -1,1 +1,1 @@
-Zendue Home Assisteant Integration Documentation
+Zendure Home Assistant Integration Documentation
