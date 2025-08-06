@@ -1,4 +1,28 @@
-# This wiki contains instructions on how to setup the Zendure Home Assistant Integration
-It is still a work in progress, so please let me know if somthing is missing
+## Overview
 
-Local mqtt: [instructions](https://github.com/FireSon/Zendure-HA/wiki/Local-Mqtt)
+- **[Installation](https://github.com/Zendure/Zendure-HA/wiki/Installation)**
+  - Tutorials
+    - [Domotica & IoT 🇺🇸](https://iotdomotica.nl/tutorial/install-zendure-home-assistant-integration-tutorial)
+    - [twoenter blog 🇺🇸](https://www.twoenter.nl/blog/en/smarthome-en/zendure-home-battery-home-assistant-integration/) or [twoenter blog 🇳🇱](https://www.twoenter.nl/blog/home-assistant-nl/zendure-thuisaccu-integratie-met-home-assistant/)
+
+
+- **Configuration:**
+  - [Fuse Group](https://github.com/Zendure/Zendure-HA/wiki/Fuse-Group) 
+  - Zendure Manager
+    - [Power distribution strategy](https://github.com/Zendure/Zendure-HA/wiki/Power-distribution-strategy)
+  - [Local Mqtt](https://github.com/Zendure/Zendure-HA/wiki/Local-Mqtt)
+  - Home Assistent Energy Dashboard
+
+- **Supported devices:**
+  - Ace1500
+  - Aio2400
+  - Hyper2000
+  - Hub1200
+  - Hub2000
+  - [SF800](https://github.com/Zendure/Zendure-HA/wiki/SolarFlow-800)
+  - SF800 Pro
+  - SF2400 AC
+  - SuperBase V6400
+
+- **Device Automation:**
+  - Cheap hours.
