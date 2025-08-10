@@ -17,8 +17,8 @@ The local Mqtt settings look like this:
 the options are:
 - Mqtt server address, can also be an ip address ==> please do not use 'core-mosquitto' since that is not a real network address!!
 - Mqqt server port address, the default for this setting is 1883
-- Mqqt username
-- Mqtt password
+- Mqqt username (could be a HA user or you create a user/PW in the Mosquitto broker configuration)
+- Mqtt password (the PW of the used HA user or the PW of the created user the Mosquitto broker configuration)
 - Wifi SID, needed to reconfigure the device
 - Wifi password, needed to reconfigure the device
 
