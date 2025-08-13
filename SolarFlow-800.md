@@ -1,4 +1,3 @@
-# **SolarFlow 800**
 ## **Battery Pack Data Properties**
 | Attribute | Data Type | Description |
 |-----------|----------|-------------|
