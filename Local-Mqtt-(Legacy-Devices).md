@@ -38,7 +38,7 @@ Once you open the notification, it will show in case of an error:
 
 <img width="457" height="179" alt="image" src="https://github.com/user-attachments/assets/583f116d-0eef-4d44-bb9d-cd2057027796" />
 
-If it fails you can use the MQTT reset button to start the process again:
+If it fails you can use the MQTT reset button to start the process again, it might take several trys, depending on the Bluetooth connection:
 
 <img width="469" height="56" alt="image" src="https://github.com/user-attachments/assets/1278befb-8989-4f56-944c-085de8f85edf" />
 
