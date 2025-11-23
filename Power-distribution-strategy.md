@@ -1,3 +1,5 @@
+## _This page is slightly outdated and will be updated soon_
+
 # The Power distribution strategy has the following rules:
 
 Use one device as much as possible
