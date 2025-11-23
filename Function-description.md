@@ -1,6 +1,6 @@
 **Zendure Manager**
 
-The target of the manager is to keep the P1 sensor at 0W by controlling the in- and output power of the devices. There are several modes available
+The target of the manager is to keep the P1 sensor at 0W by controlling the in- and output power of the devices (Smart Matching, Smart charge/discharge). There are several modes available
 * **OFF:**
 In this mode, the manager does not controll the devices. This is usefull if you want to use HEMS or another energy-program in the App, or implementing your own strategy to control the device by using the _AC-mode_ and the entities _inputLimit_ and _outputLimit_. These are the same controls as in the page _On-grid setting_ in the App.
 
@@ -16,4 +16,10 @@ The power for the single devices will be distributed according to their [fusegro
 In this mode a constant value will be put or taken into the grid. The amount can be set with the _Manual Power_ entity. A negative value will charge the battery (if the device support AC loading), a positive value will unload the battery. The value control the AC in- output, not the power in- or out of the battery. In case you have connected PV panels to your device, any solarpower higher than the demanded power, will load the battery (with positive _Manual Power_). If the battery is full, than the power feed into grid may exceed the _Manual Power_ depending on you bypass (_gridReverse_) setting
 
 * **Smart Matching**
+In this mode, the manager tries to keep the P1 sensor at 0W as long there is battery-capacity to fulfill the needs. As stated earlier, the power of multiple devices will be distributed according the fuse-group settings and depending on the SoC level within the fuse group. When a device switches to bypass mode, the excess power is used to charge other AC-capable devices.
 
+* **Smart discharge only**
+This mode is smilar to _Smart Matching_, but allows only discharge of the devices. This will not affect the solarInputPower of attached PV panels, any excess power will load the battery, but devices wich are used with AC load/unload only are not charged.
+
+* **Smart charge only**
+Also similar to _Smart Matching_, but allows only chargeing of the devices. Also more useful for AC load/unload only devices to charge them over the day, to have energy for the night. This helps also on strongly switching scenarios i.e. a stove which need more power than solarpower is available, that there is no frequent charge/discharge of the battery.
