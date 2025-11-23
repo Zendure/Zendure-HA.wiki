@@ -27,3 +27,5 @@
 
 - **Device Automation:**
   - Cheap hours.
+
+- **[Troubleshooting](https::github.com/Zendure/Zendure-HA-wiki/Troubleshooting)**
